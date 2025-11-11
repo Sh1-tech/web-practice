@@ -1,0 +1,136 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: #2e2a32;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vb;
+}
+
+.card_contener{
+    max-width: 800px;
+    width: 100%;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center; /* بدل stretch */
+    gap: 1.25rem;
+    transition: all 0.4s;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    box-shadow: rgba(0, 0, 0, 0.17) 0px -23px 25px 0px inset, 
+                rgba(0, 0, 0, 0.15) 0px -36px 30px 0px inset, 
+                rgba(0, 0, 0, 0.1) 0px -79px 40px 0px inset, 
+                rgba(0, 0, 0, 0.06) 0px 2px 1px, 
+                rgba(0, 0, 0, 0.09) 0px 4px 2px, 
+                rgba(0, 0, 0, 0.09) 0px 8px 4px, 
+                rgba(0, 0, 0, 0.09) 0px 16px 8px, 
+                rgba(0, 0, 0, 0.09) 0px 32px 16px;
+    overflow: hidden;
+}
+
+.cules{
+    flex: 0 0 auto; /* يمنع التمدد */
+     width: 120px;    /* عرض الكرت */
+    height: 400px;   /* ارتفاع الكرت */
+    gap: 1;
+    transition: all 0.4s;
+}
+.cules img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 16px;
+    cursor: pointer;
+    
+}
+.cules:nth-child(odd){
+    translate: 0 -20%;
+}
+
+.card_contener .cules:not(:hover){
+    filter: grayscale(100%);
+}
+.container .slides{
+    width: 500%;
+    height: 100%;
+    display: flex;
+}
+
+
+.slides .slide{
+    width: 20%;
+    transition: 0.8s;
+}
+
+.slide img{
+    width: 100%;
+    height: 100%;
+}
+
+.slides input{
+    /* display: none; */
+    position: absolute;
+    visibility: hidden;
+}
+
+.navigation{
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translate(-50%);
+    display: flex;
+}
+
+.navigation .bar{
+    width: 50px;
+    height: 15px;
+    border: 2px solid #fff;
+    margin: 6px;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+.bar:hover{
+    background: #fff;
+}
+
+#radio1:checked ~ .s1{
+    margin-left: 0;
+}
+#radio2:checked ~ .s1{
+    margin-left: -20%;
+}
+#radio3:checked ~ .s1{
+    margin-left: -40%;
+}
+#radio4:checked ~ .s1{
+    margin-left: -60%;
+}
+#radio5:checked ~ .s1{
+    margin-left: -80%;
+}
+
+
+#radio1:checked ~ .navigation .bar1{
+    background: #fff;
+}
+#radio2:checked ~ .navigation .bar2{
+    background: #fff;
+}
+#radio3:checked ~ .navigation .bar3{
+    background: #fff;
+}
+#radio4:checked ~ .navigation .bar4{
+    background: #fff;
+}
+#radio5:checked ~ .navigation .bar5{
+    background: #fff;
+}
